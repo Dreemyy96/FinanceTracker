@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceTracker.Core", "FinanceTracker.Core\FinanceTracker.Core.csproj", "{8DFE0C3D-F77E-405A-BD6A-01075B9E6A50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceTracker.Infrastructure", "FinanceTracker.Infrastructure\FinanceTracker.Infrastructure.csproj", "{3D45C377-1170-4FFC-828A-EDA7FFC8A1DE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceTracker.Application", "FinanceTracker.Application\FinanceTracker.Application.csproj", "{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8DFE0C3D-F77E-405A-BD6A-01075B9E6A50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DFE0C3D-F77E-405A-BD6A-01075B9E6A50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DFE0C3D-F77E-405A-BD6A-01075B9E6A50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DFE0C3D-F77E-405A-BD6A-01075B9E6A50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D45C377-1170-4FFC-828A-EDA7FFC8A1DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D45C377-1170-4FFC-828A-EDA7FFC8A1DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D45C377-1170-4FFC-828A-EDA7FFC8A1DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D45C377-1170-4FFC-828A-EDA7FFC8A1DE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
