@@ -6,6 +6,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceTracker.Infrastructu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceTracker.Application", "FinanceTracker.Application\FinanceTracker.Application.csproj", "{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceTracker.Api", "FinanceTracker.Api\FinanceTracker.Api.csproj", "{D98CEB45-48E2-4E47-922C-33717F408F74}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FinanceTracker.Abstraction", "FinanceTracker.Abstraction\FinanceTracker.Abstraction.csproj", "{B2A9323E-3713-41CC-9D8C-EDC13E9E4F9E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +28,13 @@ Global
 		{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A6FAE5AA-5FBD-414D-8F41-20C5C3BFC00C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D98CEB45-48E2-4E47-922C-33717F408F74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D98CEB45-48E2-4E47-922C-33717F408F74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D98CEB45-48E2-4E47-922C-33717F408F74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D98CEB45-48E2-4E47-922C-33717F408F74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2A9323E-3713-41CC-9D8C-EDC13E9E4F9E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2A9323E-3713-41CC-9D8C-EDC13E9E4F9E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2A9323E-3713-41CC-9D8C-EDC13E9E4F9E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2A9323E-3713-41CC-9D8C-EDC13E9E4F9E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

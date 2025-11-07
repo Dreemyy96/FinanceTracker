@@ -1,0 +1,13 @@
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\bin\Debug\net9.0\FinanceTracker.Abstraction.deps.json
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\bin\Debug\net9.0\FinanceTracker.Abstraction.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\bin\Debug\net9.0\FinanceTracker.Abstraction.pdb
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.csproj.AssemblyReference.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.AssemblyInfoInputs.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.AssemblyInfo.cs
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.csproj.CoreCompileInputs.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.sourcelink.json
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\refint\FinanceTracker.Abstraction.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\FinanceTracker.Abstraction.pdb
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Abstraction\obj\Debug\net9.0\ref\FinanceTracker.Abstraction.dll

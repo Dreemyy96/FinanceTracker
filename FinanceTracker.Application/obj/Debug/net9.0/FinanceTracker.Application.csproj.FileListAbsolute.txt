@@ -1,0 +1,16 @@
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\bin\Debug\net9.0\FinanceTracker.Application.deps.json
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\bin\Debug\net9.0\FinanceTracker.Application.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\bin\Debug\net9.0\FinanceTracker.Application.pdb
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\bin\Debug\net9.0\FinanceTracker.Core.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\bin\Debug\net9.0\FinanceTracker.Core.pdb
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.csproj.AssemblyReference.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.AssemblyInfoInputs.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.AssemblyInfo.cs
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.csproj.CoreCompileInputs.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.sourcelink.json
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceT.00C3F739.Up2Date
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\refint\FinanceTracker.Application.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\FinanceTracker.Application.pdb
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Application\obj\Debug\net9.0\ref\FinanceTracker.Application.dll

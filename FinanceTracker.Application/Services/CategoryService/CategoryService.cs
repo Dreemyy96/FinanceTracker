@@ -1,13 +1,14 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Linq;
+using System.Threading;
 using System.Threading.Tasks;
 using FinanceTracker.Application.DTOs.Request;
 using FinanceTracker.Application.DTOs.Response;
 using FinanceTracker.Core.Entities;
 using FinanceTracker.Core.Interfaces.Repositories;
-using FinanceTracker.Core.Interfaces.Services;
 
-namespace FinanceTracker.Application.Services;
+namespace FinanceTracker.Application.Services.CategoryService;
 
 public class CategoryService : ICategoryService
 {
@@ -18,9 +19,9 @@ public class CategoryService : ICategoryService
         _repository = repository;
     }
 
-    public async Task<IEnumerable<CategoryDto>> GetAllAsync()
+    public async Task<IEnumerable<CategoryDto>> GetAllAsync(CancellationToken cancellationToken)
     {
-        var categories = await _repository.GetAllAsync();
+        var categories = await _repository.GetAllAsync(cancellationToken);
         if (categories == null)
             return null;
 
@@ -38,37 +39,45 @@ public class CategoryService : ICategoryService
         return categoriesDtos;
     }
 
-    public async Task<CategoryDto> GetByIdAsync(Guid id)
+    public async Task<CategoryDto> GetByIdAsync(Guid id, CancellationToken cancellationToken)
     {
-        var category = await _repository.GetByIdAsync(id);
+        var category = await _repository.GetByIdAsync(id, cancellationToken);
         return category == null
             ? null
             : new CategoryDto() { Id = category.Id, Name = category.Name, Type = category.Type.ToString() };
     }
 
-    public async Task<Guid> CreateAsync(CreateCategoryDto categoryDto)
+    public async Task<Guid?> CreateAsync(CreateCategoryDto categoryDto, CancellationToken cancellationToken)
     {
+        var existingCategory = await _repository.GetByNameAsync(categoryDto.Name, cancellationToken);
+        if (existingCategory != null && existingCategory.Type == categoryDto.Type)
+            return null;
+        
         var category = new Category(
             Guid.NewGuid(),
             categoryDto.Name,
             (int)categoryDto.Type);
-
-        var id = await _repository.AddAsync(category);
+        
+        var id = await _repository.AddAsync(category, cancellationToken);
         return id;
     }
 
-    public async Task<bool> UpdateAsync(UpdateCategoryDto categoryDto)
+    public async Task<bool> UpdateAsync(UpdateCategoryDto categoryDto, CancellationToken cancellationToken)
     {
-        var category = await _repository.GetByIdAsync(categoryDto.Id);
+        var category = await _repository.GetByIdAsync(categoryDto.Id, cancellationToken);
         if (category == null) return false;
 
+        if(await _repository.RecordExistsByNameAsync(categoryDto.Name, cancellationToken))
+            return false;
+        
         if (!string.IsNullOrWhiteSpace(categoryDto.Name))
             category.UpdateName(categoryDto.Name);
         if (categoryDto.Type != null)
             category.UpdateType((int)categoryDto.Type);
 
-        return await _repository.UpdateAsync(category);
+        return await _repository.UpdateAsync(category, cancellationToken);
     }
 
-    public async Task<bool> DeleteAsync(Guid id) => await _repository.DeleteAsync(id);
+    public async Task<bool> DeleteAsync(Guid id, CancellationToken cancellationToken) =>
+        await _repository.DeleteAsync(id, cancellationToken);
 }

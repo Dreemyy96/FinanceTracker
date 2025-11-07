@@ -10,4 +10,10 @@
       <ProjectReference Include="..\FinanceTracker.Core\FinanceTracker.Core.csproj" />
     </ItemGroup>
 
+    <ItemGroup>
+      <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.10" />
+      <PackageReference Include="Microsoft.AspNetCore.Identity" Version="2.3.1" />
+      <PackageReference Include="Telegram.Bot" Version="22.7.4" />
+    </ItemGroup>
+
 </Project>

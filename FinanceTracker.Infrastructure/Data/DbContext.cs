@@ -7,6 +7,7 @@ namespace FinanceTracker.Infrastructure.Data;
 public class DbContext
 {
     private readonly string _connection;
+
     public DbContext(IOptions<NpgsqlConfigModel> connectionConfigModel)
     {
         _connection = connectionConfigModel.Value.ConnectionString;

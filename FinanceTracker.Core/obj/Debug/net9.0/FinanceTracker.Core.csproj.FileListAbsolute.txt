@@ -1,0 +1,12 @@
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\bin\Debug\net9.0\FinanceTracker.Core.deps.json
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\bin\Debug\net9.0\FinanceTracker.Core.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\bin\Debug\net9.0\FinanceTracker.Core.pdb
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\FinanceTracker.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\FinanceTracker.Core.AssemblyInfoInputs.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\FinanceTracker.Core.AssemblyInfo.cs
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\FinanceTracker.Core.csproj.CoreCompileInputs.cache
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\FinanceTracker.Core.sourcelink.json
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\FinanceTracker.Core.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\refint\FinanceTracker.Core.dll
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\FinanceTracker.Core.pdb
+C:\Users\koval\RiderProjects\FinanceTracker\FinanceTracker.Core\obj\Debug\net9.0\ref\FinanceTracker.Core.dll
